@@ -1,2 +1,1 @@
-Sidebar Text
-More Sidebar Text
+Custom Sidebar
